@@ -2,11 +2,11 @@
 	"author": "ITBA",
 	"description": "A hand-crafted recursive descent recognizer in TypeScript.",
 	"devDependencies": {
-		"@types/node": "^26.5.0",
+		"@types/node": "^26.6.11",
 		"husky": "^9.1.7",
-		"prettier": "^3.9.6",
-		"rimraf": "^6.1.3",
-		"tsx": "^4.23.13",
+		"prettier": "^3.10.1",
+		"rimraf": "^6.1.4",
+		"tsx": "^4.23.15",
 		"typescript": "^7.0.2"
 	},
 	"engines": {
